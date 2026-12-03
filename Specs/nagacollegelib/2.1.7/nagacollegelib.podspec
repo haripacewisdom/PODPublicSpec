@@ -11,8 +11,6 @@ Pod::Spec.new do |spec|
 
   spec.vendored_frameworks = '*.xcframework'
 
-#  spec.dependency 'Sentry', '8.36.0'
- # spec.dependency 'SwiftProtobuf', '1.26.0'
   spec.swift_version = '5.0'
 
 
